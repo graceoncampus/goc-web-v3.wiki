@@ -11,4 +11,4 @@ To get started, visit these pages:
 
 UI/UX Links
 
-1. [Figma](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code#prerequisites)
+1. [Figma](https://www.figma.com/design/lW8XjLzvK1fRqzetVqOs7q/GOC?node-id=298-1247&node-type=canvas)
