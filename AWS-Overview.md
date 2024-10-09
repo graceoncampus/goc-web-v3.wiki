@@ -5,6 +5,7 @@
 Amazon DynamoDB is a fully managed NoSQL database, designed for applications that require consistent, single-digit millisecond response times at any scale. It is a highly available key-value storage system. This high availability offers an "always on" experience, but requires a sacrifice in consistency to achieve. See more details in the paper [here](#).
 
 ### Console Overview (5/16/2024)
+
 ![console](https://github.com/user-attachments/assets/da86de38-aa9f-4352-b6ad-2b2439169c2b)
 
 We can view existing tables here and manually explore the items in each table with the Explore Items tab on the left nav bar.
@@ -101,9 +102,11 @@ When we update the schema, we can export the schema.graphql file and place it un
 ### Queries
 
 Here we can test GraphQL queries and mutations to ensure they work the way we expect.
+
 ![queries](https://github.com/user-attachments/assets/9b7da026-d93a-4587-99cb-13d82d567f09)
 
 The section in the brackets after the function name indicates the attributes which we want returned. In this example, when we `listRides()`, we want to specifically retrieve `items → cars → driver → name`, and so on. The main functions we need are under `src/graphql`. We have `queries.ts`, `mutations.ts`, and `subscriptions.ts`. Consider this same function in the `queries.ts` file. This returns attributes at a depth of 4. This was specified by running `amplify codegen --maxDepth 4`. Otherwise, it may only retrieve up until the attribute cars. This is why in the `amplify.yml` file I specify `amplify codegen --maxDepth 4`.
+
 ![ymp](https://github.com/user-attachments/assets/58cf5040-a553-45e0-ab3a-f816a20d19b2)
 
 ## Cognito
