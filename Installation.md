@@ -21,7 +21,7 @@ Then, run the following:
 amplify pull --appId d1afaiv4wnjkx7 --envName dev
 ```
 
-Pulls amplify things into your local github repo under src.
+Pulls amplify things into your local github repo under src. Make sure to login using AWS!
 
 ```
 amplify codegen
