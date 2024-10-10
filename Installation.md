@@ -16,4 +16,4 @@ Please also install [Prettier and turn on format on save!
 
 ## Amplify
 
-Follow [this guide](https://docs.amplify.aws/gen1/javascript/tools/cli/start/set-up-cli/) to set up Amplify.
+Follow [this guide](https://docs.amplify.aws/gen1/javascript/tools/cli/start/set-up-cli/) to set up Amplify. Contact a web team lead to make a user for you!
