@@ -7,6 +7,7 @@ To install the required dependencies, run
 ```
 $ yarn
 ```
+Note: if it gives gyp errors, try to just keep going and ignore them (Ctrl + C).
 
 Please also install [Prettier and turn on format on save!
 ](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code#prerequisites)
