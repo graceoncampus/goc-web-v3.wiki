@@ -15,4 +15,5 @@ Please also install [Prettier and turn on format on save!
 ](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code#prerequisites)
 
 ## Amplify
-TODO
+
+Follow [this guide](https://docs.amplify.aws/gen1/javascript/tools/cli/start/set-up-cli/) to set up Amplify.
