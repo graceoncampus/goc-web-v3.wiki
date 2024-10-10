@@ -17,3 +17,4 @@ Please also install [Prettier and turn on format on save!
 ## Amplify
 
 Follow [this guide](https://docs.amplify.aws/gen1/javascript/tools/cli/start/set-up-cli/) to set up Amplify. Contact a web team lead to make a user for you!
+- ADMIN: create the user for them, save the access/secret access keys, and allow console access & generate a password for them. Then, have them run `amplify configure`, and using the info you got from creating their account, have them sign in.
