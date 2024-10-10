@@ -19,13 +19,13 @@ Follow [this guide](https://docs.amplify.aws/gen1/javascript/tools/cli/start/set
 Then, run the following:
 
 ```
-amplify pull --appId d1afaiv4wnjkx7 --envName dev
+$ amplify pull --appId d1afaiv4wnjkx7 --envName dev
 ```
 
 Pulls amplify things into your local github repo under src. Note: you likely should login using AWS!
 
 ```
-amplify codegen
+$ amplify codegen
 ```
 
 Auto-generates all the graphql models. Now, to start the program do
