@@ -7,10 +7,7 @@ To install the required dependencies, run
 ```
 $ yarn
 ```
-To start, run
-```
-$ yarn start
-```
+
 Please also install [Prettier and turn on format on save!
 ](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code#prerequisites)
 
@@ -18,3 +15,20 @@ Please also install [Prettier and turn on format on save!
 
 Follow [this guide](https://docs.amplify.aws/gen1/javascript/tools/cli/start/set-up-cli/) to set up Amplify. Contact a web team lead to make a user for you!
 - ADMIN: create the user for them, save the access/secret access keys, and allow console access & generate a password for them. Then, have them run `amplify configure`, and using the info you got from creating their account, have them sign in.
+Then, run the following:
+
+```
+amplify pull --appId d1afaiv4wnjkx7 --envName dev
+```
+
+Pulls amplify things into your local github repo under src.
+
+```
+amplify codegen
+```
+
+Auto-generates all the graphql models. Now, to start the program do
+
+```
+$ yarn start
+```
