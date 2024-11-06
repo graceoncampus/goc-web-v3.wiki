@@ -12,3 +12,5 @@ To get started, visit these pages:
 UI/UX Links
 
 1. [Figma](https://www.figma.com/design/lW8XjLzvK1fRqzetVqOs7q/GOC?node-id=298-1247&node-type=canvas)
+
+Migration to Chakra
