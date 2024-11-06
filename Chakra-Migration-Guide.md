@@ -2,7 +2,7 @@
 2. `yarn` to install Chakra 
 3. For the file you're modifying, name it `Chakra[filename]` e.g. `ChakraHeader.tsx`
 
-***Make sure to use Chakra 3.0 (https://www.chakra-ui.com) NOT 2.0 or 1.0***
+***Make sure to reference Chakra 3.0 documentation (https://www.chakra-ui.com) NOT 2.0 or 1.0***
 
 ## What to know about Chakra
 1. All global styles are in `theme.ts`. Reference that to used commonly used styles.
