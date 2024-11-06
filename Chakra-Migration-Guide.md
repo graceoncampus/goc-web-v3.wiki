@@ -4,6 +4,9 @@
 
 ***Make sure to use Chakra 3.0 (https://www.chakra-ui.com) NOT 2.0 or 1.0***
 
+## What to know about Chakra
+1. All global styles are in `theme.ts`. Reference that to used commonly used styles.
+
 ## Changes
 1. Remove React Bootstrap and Sass, replacing it with Chakra.
 2. Divide up Components folder (and decapitalize folder names), turning it into:
