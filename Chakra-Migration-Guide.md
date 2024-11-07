@@ -10,6 +10,7 @@
 ## Changes
 1. Remove React Bootstrap and Sass, replacing it with Chakra.
 2. Divide up Components folder (and decapitalize folder names), turning it into:
+***Move things out of the old folder structure as you implement each page***
 ```
 components/
 	Button.tsx
