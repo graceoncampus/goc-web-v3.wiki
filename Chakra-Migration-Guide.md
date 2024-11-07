@@ -19,7 +19,7 @@ components/
 	Navbar.tsx
 	...
 layouts/
-	HeaderPage.tsx
+	SplitLayout.tsx
 	...
 pages/
 	Landing.tsx
