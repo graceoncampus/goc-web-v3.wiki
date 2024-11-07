@@ -22,7 +22,7 @@ layouts/
 	SplitLayout.tsx
 	...
 pages/
-	Landing.tsx
-	MinistryTeams.tsx
+	LandingPage.tsx
+	MinistryTeamsPage.tsx
 	...
 ```
