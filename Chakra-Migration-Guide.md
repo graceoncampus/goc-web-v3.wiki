@@ -4,7 +4,7 @@
 
 **Chakra specific guidelines**
 1. Try not to use shortcut/abbreviated shortcut prop names (e.g. use `margin` instead of `m` and `padding` instead of `p`). We want to make things as easy as possible to read!
-2. Use the `function` keyword instead of arrow functions for component definitions
+2. Use the arrow functions instead of the `function` keyword for component definitions
 3. Whenever using a color or font size etc., **please reference theme.ts** instead of hardcoding. For example, instead of using `#F6F6F6` for background color, use `goc.gray`. 
 
 ***Make sure to reference Chakra 3.0 documentation (https://www.chakra-ui.com) NOT 2.0 or 1.0***
