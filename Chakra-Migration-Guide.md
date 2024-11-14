@@ -7,7 +7,7 @@
 2. Use the arrow functions instead of the `function` keyword for component definitions
 3. Whenever using a color or font size etc., **please reference theme.ts** instead of hardcoding. For example, instead of using `#F6F6F6` for background color, use `goc.gray`. 
 
-** Common errors **
+**Common errors**
 1. Make sure to reference Chakra 3.0 documentation (https://www.chakra-ui.com) NOT 2.0 or 1.0
 2. If there are a ton of import errors, it could be because one of the folders is not lowercased properly (e.g. we renamed Component/ -> component/, and git doesn't pick that up. Contact Shawn to help you to fix that. Here's what the folder structure looks like on my end:
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/89e85fa6-6686-42ed-8f5b-5741ef2f5076">
