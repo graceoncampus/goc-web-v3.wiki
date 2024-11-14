@@ -4,6 +4,7 @@
 
 **Chakra specific guidelines**
 1. Try not to use shortcut/abbreviated shortcut prop names (e.g. use `margin` instead of `m` and `padding` instead of `p`). We want to make things as easy as possible to read!
+2. Use arrow functions for component definitions
 
 ***Make sure to reference Chakra 3.0 documentation (https://www.chakra-ui.com) NOT 2.0 or 1.0***
 
