@@ -2,6 +2,9 @@
 2. `yarn` to install Chakra 
 3. For the file you're modifying, name it `Chakra[filename]` e.g. `ChakraHeader.tsx`
 
+**Chakra specific guidelines**
+1. Try not to use shortcut/abbreviated shortcut prop names (e.g. use `margin` instead of `m` and `padding` instead of `p`). We want to make things as easy as possible to read!
+
 ***Make sure to reference Chakra 3.0 documentation (https://www.chakra-ui.com) NOT 2.0 or 1.0***
 
 ## What to know about Chakra
