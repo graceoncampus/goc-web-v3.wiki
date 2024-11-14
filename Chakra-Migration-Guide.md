@@ -1,6 +1,6 @@
 1. Switch to `migrate-to-chakra` branch
 2. `yarn` to install Chakra 
-3. For the file you're modifying, name it `Chakra[filename]` e.g. `ChakraHeader.tsx`
+3. If you refactor a file, don't delete the old Bootstrap file -- rename the old Bootstrap file to `[filename]Old.tsx`. For example, for Navbar rename it to `NavbarOld.tsx` and create a Chakra `Navbar.tsx`
 
 **Chakra specific guidelines**
 1. Try not to use shortcut/abbreviated shortcut prop names (e.g. use `margin` instead of `m` and `padding` instead of `p`). We want to make things as easy as possible to read!
