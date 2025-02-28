@@ -3,10 +3,9 @@
 ### Frontend
 - React
 - Typescript
-- React Bootstrap
-- Scss
+- Chakra UI
 
-### Backend
+### Backend (Amplify Gen 1)
 - Appsync Graphql API
 - DynamoDB
 
