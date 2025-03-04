@@ -116,3 +116,7 @@ The section in the brackets after the function name indicates the attributes whi
 ## Creating a Ministry Team Account
 
 [TODO]
+
+## Lambda
+
+We use AWS Lambda to host our rides backend function. The code, upon an `amplify pull` is located in `amplify/function`. You can check Lambda logs through CloudWatch. 
