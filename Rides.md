@@ -1,0 +1,3 @@
+- [Amplify functions](https://docs.amplify.aws/gen1/react/build-a-backend/functions/) used for rides. To access the code, first run `amplify pull` and then view amplify/backend/function/updateRides. Main function is in updateRides/src/index.js
+- To test the code, put input in amplify/backend/function/updateRides/src/event.json
+- To deploy the code, run `amplify push`
