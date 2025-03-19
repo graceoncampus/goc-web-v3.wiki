@@ -8,7 +8,7 @@
 ### Backend (Amplify Gen 1)
 - Appsync Graphql API
 - DynamoDB
-- Amplify functions (https://docs.amplify.aws/gen1/react/build-a-backend/functions/) used for rides.
+- [Amplify functions used for rides.](https://github.com/graceoncampus/goc-web-v3/wiki/Rides)
 
 ## Architecture
 
