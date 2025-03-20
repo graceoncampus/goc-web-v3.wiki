@@ -9,6 +9,7 @@
 - Appsync Graphql API
 - DynamoDB
 - [Amplify functions used for rides.](https://github.com/graceoncampus/goc-web-v3/wiki/Rides)
+- [Amplify auth for authentication & user groups](https://docs.amplify.aws/gen1/react/build-a-backend/auth/)
 
 ## Architecture
 
